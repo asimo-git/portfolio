@@ -1,4 +1,4 @@
-import { FiZap, FiTool, FiSmartphone, FiLayers } from "react-icons/fi";
+import { FiZap, FiTool, FiSmartphone, FiLayers, FiDatabase } from "react-icons/fi";
 import {
     FaReact,
     FaGitAlt,
@@ -60,6 +60,7 @@ export const skillContent = {
         { icon: SiJest, name: "Jest" },
         { icon: SiVite, name: "Vite" },
         { icon: SiRedux, name: "Redux" },
+        { icon: FiDatabase, name: "Zustand" },
         { icon: SiNextdotjs, name: "Next.js" },
         { icon: SiEslint, name: "ESLint" },
         { icon: FiGlobe, name: "REST API" },
@@ -80,16 +81,34 @@ type Project = {
 export const projectsContent = {
     projects: <Project[]>[
         {
+            key: "arendomania",
+            img: "/projects/6.png",
+            link: "https://daily-rent-of-housing-fontend-react.vercel.app/",
+            tags: ["React", "Redux Toolkit", "Next.js", "TypeScript", "Vercel"],
+        },
+        {
+            key: "hat",
+            img: "/projects/7.png",
+            link: "https://asimo-hat.vercel.app/",
+            tags: ["React", "Zustand", "Vite", "TypeScript", "PWA", "Vercel"],
+        },
+        {
+            key: "cauldron",
+            img: "/projects/8.png",
+            link: "https://alchemist-s-cauldron.vercel.app/",
+            tags: ["TypeScript", "Vite", "Sass", "PWA", "Vercel"],
+        },
+        {
+            key: "upholstery",
+            img: "/projects/9.png",
+            link: "https://kovalenko-leather.vercel.app/",
+            tags: ["React", "Next.js", "Tailwind", "TypeScript", "Vercel"],
+        },
+        {
             key: "manicure",
             img: "/projects/1.png",
             link: "https://asimo-git.github.io/lightweight-template/",
             tags: ["JavaScript", "CSS", "Vite"],
-        },
-        {
-            key: "rickmorty",
-            img: "/projects/2.png",
-            link: "https://asimo-git.github.io/rick-and-morty-task",
-            tags: ["React", "JavaScript", "WebSocket"],
         },
         {
             key: "coffee",
@@ -100,7 +119,7 @@ export const projectsContent = {
         {
             key: "calendar",
             img: "/projects/4.png",
-            link: "https://asimo-git.github.io/rick-and-morty-task",
+            link: "https://lj-calendar.vercel.app/",
             tags: ["React", "TypeScript", "Next.js", "Vercel", "SPA"],
         },
         {
@@ -116,12 +135,13 @@ export const projectsContent = {
                 "Vercel",
             ],
         },
-        {
-            key: "arendomania",
-            img: "/projects/6.png",
-            link: "https://daily-rent-of-housing-fontend-react.vercel.app/",
-            tags: ["React", "Redux Toolkit", "Next.js", "TypeScript", "Vercel"],
+         {
+            key: "rickmorty",
+            img: "/projects/2.png",
+            link: "https://asimo-git.github.io/rick-and-morty-task",
+            tags: ["React", "JavaScript", "WebSocket"],
         },
+        
     ],
 };
 

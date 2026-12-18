@@ -50,13 +50,25 @@
     "projects": {
         "subtitle": "03. Projects",
         "items": {
+            "arendomania": {
+                "title": "Arendomania",
+                "description": "A vacation rental booking platform for the Russian market. Project is currently in active development."
+            },
+            "hat": {
+                "title": "Hat Game",
+                "description": "A Hat game with classic rules, designed primarily for smartphones. Flexible settings and custom word dictionaries. Works as a PWA, so it can be installed on your smartphone."
+            },
+            "cauldron": {
+                "title": "Alchemist's Cauldron",
+                "description": "A browser game in a gothic fantasy style. No registration required, works as a PWA."
+            },
+            "upholstery": {
+                "title": "Furniture Upholstery Specialist Website",
+                "description": "A website for a furniture reupholstery and upholstery specialist. In development, MVP stage."
+            },
             "manicure": {
                 "title": "Manicure Specialist Portfolio",
                 "description": "A modern single-page business card website. Optimized for high performance and fast loading speeds."
-            },
-            "rickmorty": {
-                "title": "Rick and Morty API Viewer",
-                "description": "An interface for interacting with a public API, featuring character search and filtering functionality."
             },
             "coffee": {
                 "title": "Coffee House",
@@ -70,9 +82,9 @@
                 "title": "CryptoTracker",
                 "description": "A real-time cryptocurrency tracking app. Integrated WebSockets to display live market data."
             },
-            "arendomania": {
-                "title": "Arendomania",
-                "description": "A vacation rental booking platform for the Russian market. Project is currently in active development."
+             "rickmorty": {
+                "title": "Rick and Morty API Viewer",
+                "description": "An interface for interacting with a public API, featuring character search and filtering functionality."
             }
         }
     },
